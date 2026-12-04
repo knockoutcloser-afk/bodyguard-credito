@@ -426,3 +426,44 @@ h2 { font-size: 38px; line-height: 1.12; letter-spacing: 0; }
   .footer-bottom span { font-size: 12px; }
   .footer-bottom p { font-size: 13px; }
 }
+
+/* Crédito empresarial: preserve the original layout with a seamless brushed finish. */
+:root { --background: #0d1b2a; --card: #1b263b; --planner-surface: #0d1b2a; --gradient-titanium: linear-gradient(160deg, var(--titanium-bright), var(--titanium-mid) 55%, var(--titanium-shade)); }
+.button-titanium, .button-titanium:hover { background: var(--titanium-brush), var(--gradient-titanium); color: var(--titanium-foreground); border-color: var(--titanium-edge); box-shadow: var(--glow-titanium), 0 0 22px color-mix(in oklab,var(--highlight) 22%,transparent); }
+.certification { border-color: color-mix(in oklab,var(--highlight) 50%,transparent); font-size: 11px; }
+.certification-bodyguard { width: 38px; height: 38px; }
+.certification-mega, .footer-mega-logo { width: 100px; height: 48px; object-fit: contain; background: var(--foreground); border-radius: 6px; }
+.hero-copy > p, .section-header p, .step p, .benefit p, .profile-grid p, .faq details p, .partner-note { font-size: 15px; line-height: 1.6; }
+.hero-checks, .hero-advisor strong, .hero-advisor small, .brand span, .desktop-nav, .nav-cta, .planner-top small, .planner-description, .field, .input-wrap input, .option-choice, .secure-note, .metric span, .eyebrow, .faq summary, .final-trust, .footer-links, .footer-links button, .footer-bottom, .legal-dialog p, .appointment-intro, .advisor-specialty, .timezone, .time-grid button { font-size: 14px; line-height: 1.5; }
+.hero-copy > p strong { font-weight: 700; }
+.step, .benefit, .profile-grid, .profile-list > div, .metric, .alliance-card { border-color: color-mix(in oklab,var(--highlight) 35%,var(--border)); box-shadow: 0 0 20px color-mix(in oklab,var(--highlight) 10%,transparent); }
+.alliance-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; max-width: 920px; margin-inline: auto; }
+.alliance-card { padding: 26px; border: 1px solid; border-radius: 18px; background: var(--glass); text-align: center; }
+.alliance-logo { display: flex; justify-content: center; align-items: center; height: 105px; background: var(--foreground); border-radius: 12px; padding: 12px; }
+.alliance-logo img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.bodyguard-alliance img { border-radius: 50%; }
+.alliance-card h3 { font-size: 18px; margin: 20px 0 8px; }
+.alliance-card p, .testimonial-placeholder p { color: var(--muted-foreground); font-size: 15px; line-height: 1.6; }
+.testimonial-placeholder { min-height: auto; max-width: 650px; margin-inline: auto; text-align: center; }
+.credit-options { border: 0; padding: 0; margin: 0; }
+.credit-choice { display: flex; align-items: center; cursor: pointer; border: 1px solid var(--input); border-radius: 8px; background: var(--secondary); color: var(--foreground); padding-inline: 12px; }
+.credit-choice:has(input:focus-visible) { outline: 2px solid var(--highlight); outline-offset: 2px; }
+.credit-choice.selected { background: var(--accent); border-color: var(--primary); }
+.credit-choice input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.credit-choice > svg { width: 18px; flex-shrink: 0; }
+.credit-documents { margin: 0 0 18px; padding: 14px; border: 1px solid var(--border); border-radius: 10px; font-size: 14px; }
+.credit-documents p { color: var(--muted-foreground); line-height: 1.5; margin: 6px 0 0; }
+.topic-icon { color: var(--highlight); width: 22px; flex-shrink: 0; }
+.footer-links { flex-wrap: wrap; align-items: center; }
+.footer-bottom > div p { text-align: left; }
+@media(max-width:760px) {
+  .brand span { font-size: 10px; }
+  .hero-copy > p, .hero-checks, .planner-description, .field, .option-choice, .secure-note, .metric span, .section-header p, .benefit p, .faq summary, .faq details p, .footer-bottom, .footer-links button { font-size: 14px; }
+  .certification { font-size: 9px; gap: 8px; }
+  .certification-bodyguard { width: 30px; height: 30px; }
+  .certification-mega { width: 78px; height: 37px; }
+  .alliance-grid { grid-template-columns: 1fr; }
+  .hero-advisor small { font-size: 12px; }
+  .footer-mega-logo { width: 90px; height: 45px; }
+  .footer-links { gap: 12px; }
+}
