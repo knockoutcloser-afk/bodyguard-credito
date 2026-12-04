@@ -10,11 +10,17 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as ApiPublicCreditoEventsRouteImport } from './routes/api/public/credito-events'
 import { Route as ApiPublicFianzasEventsRouteImport } from './routes/api/public/fianzas-events'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicCreditoEventsRoute = ApiPublicCreditoEventsRouteImport.update({
+  id: '/api/public/credito-events',
+  path: '/api/public/credito-events',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ApiPublicFianzasEventsRoute = ApiPublicFianzasEventsRouteImport.update({
@@ -25,27 +31,35 @@ const ApiPublicFianzasEventsRoute = ApiPublicFianzasEventsRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/api/public/credito-events': typeof ApiPublicCreditoEventsRoute
   '/api/public/fianzas-events': typeof ApiPublicFianzasEventsRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/api/public/credito-events': typeof ApiPublicCreditoEventsRoute
   '/api/public/fianzas-events': typeof ApiPublicFianzasEventsRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/api/public/credito-events': typeof ApiPublicCreditoEventsRoute
   '/api/public/fianzas-events': typeof ApiPublicFianzasEventsRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/api/public/fianzas-events'
+  fullPaths: '/' | '/api/public/credito-events' | '/api/public/fianzas-events'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/api/public/fianzas-events'
-  id: '__root__' | '/' | '/api/public/fianzas-events'
+  to: '/' | '/api/public/credito-events' | '/api/public/fianzas-events'
+  id:
+    | '__root__'
+    | '/'
+    | '/api/public/credito-events'
+    | '/api/public/fianzas-events'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  ApiPublicCreditoEventsRoute: typeof ApiPublicCreditoEventsRoute
   ApiPublicFianzasEventsRoute: typeof ApiPublicFianzasEventsRoute
 }
 
@@ -56,6 +70,13 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/credito-events': {
+      id: '/api/public/credito-events'
+      path: '/api/public/credito-events'
+      fullPath: '/api/public/credito-events'
+      preLoaderRoute: typeof ApiPublicCreditoEventsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/api/public/fianzas-events': {
@@ -70,6 +91,7 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  ApiPublicCreditoEventsRoute: ApiPublicCreditoEventsRoute,
   ApiPublicFianzasEventsRoute: ApiPublicFianzasEventsRoute,
 }
 export const routeTree = rootRouteImport
