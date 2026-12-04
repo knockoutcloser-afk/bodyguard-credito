@@ -469,7 +469,7 @@ h2 { font-size: 38px; line-height: 1.12; letter-spacing: 0; }
 }
 
 /* Crédito: fondos corporativos y acabados metálicos. */
-.hero { background: linear-gradient(90deg, color-mix(in oklab, var(--background) 82%, transparent), color-mix(in oklab, var(--background) 76%, transparent)), url('/images/business-financing-office.png') 75% center / cover; }
+.hero { background: linear-gradient(90deg, color-mix(in oklab, var(--background) 84%, transparent), color-mix(in oklab, var(--background) 78%, transparent)), url('/images/business-financing-office.png') 75% center / cover; }
 .hero h1 .hero-titanium { background: var(--titanium-brush), var(--gradient-titanium); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .hero-copy > p strong { color: var(--foreground); }
 .profile-section { background: linear-gradient(color-mix(in oklab, var(--background) 84%, transparent), color-mix(in oklab, var(--background) 88%, transparent)), url('/images/business-growth.png') center / cover; }
@@ -483,7 +483,7 @@ h2 { font-size: 38px; line-height: 1.12; letter-spacing: 0; }
 .footer-mega-logo { width: 132px; height: 58px; }
 .alliance-logo.titanium-logo { height: 130px; padding: 14px; }
 .alliance-card.alliance-bodyguard { display: flex; align-items: stretch; gap: 20px; text-align: left; }
-.alliance-portrait { width: 48%; min-width: 0; align-self: stretch; object-fit: cover; object-position: center top; border: 1px solid var(--border); border-radius: 12px; }
+.alliance-portrait { width: 48%; min-width: 0; align-self: stretch; object-fit: cover; object-position: left top; border: 1px solid var(--border); border-radius: 12px; }
 .alliance-bodyguard-content { flex: 1; min-width: 0; }
 .alliance-bodyguard .alliance-logo { justify-content: flex-start; width: 100%; height: 105px; padding: 0; background: transparent; }
 .alliance-bodyguard h3 { margin-top: 14px; }
