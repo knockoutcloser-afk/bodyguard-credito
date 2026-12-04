@@ -469,7 +469,9 @@ h2 { font-size: 38px; line-height: 1.12; letter-spacing: 0; }
 }
 
 /* Crédito: fondos corporativos y acabados metálicos. */
-.hero { background: linear-gradient(90deg, color-mix(in oklab, var(--background) 94%, transparent), color-mix(in oklab, var(--background) 83%, transparent)), url('/images/business-financing-office.png') center / cover; }
+.hero { background: linear-gradient(90deg, color-mix(in oklab, var(--background) 82%, transparent), color-mix(in oklab, var(--background) 76%, transparent)), url('/images/business-financing-office.png') 75% center / cover; }
+.hero h1 .hero-titanium { background: var(--titanium-brush), var(--gradient-titanium); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.hero-copy > p strong { color: var(--foreground); }
 .profile-section { background: linear-gradient(color-mix(in oklab, var(--background) 84%, transparent), color-mix(in oklab, var(--background) 88%, transparent)), url('/images/business-growth.png') center / cover; }
 .hero-copy > p, .profile-grid p { color: var(--soft-highlight); }
 .button-titanium, .button-titanium:hover { background: var(--titanium-brush), var(--gradient-titanium); color: var(--titanium-foreground); }
@@ -480,16 +482,19 @@ h2 { font-size: 38px; line-height: 1.12; letter-spacing: 0; }
 .certification-mega { width: 120px; height: 50px; }
 .footer-mega-logo { width: 132px; height: 58px; }
 .alliance-logo.titanium-logo { height: 130px; padding: 14px; }
-.alliance-bodyguard { display: flex; align-items: center; justify-content: center; gap: 16px; height: 130px; }
-.alliance-portrait { width: 100px; height: 130px; object-fit: cover; object-position: center 25%; border: 1px solid var(--border); border-radius: 12px; }
-.alliance-bodyguard .alliance-logo { width: 130px; height: 130px; background: transparent; }
+.alliance-card.alliance-bodyguard { display: flex; align-items: stretch; gap: 20px; text-align: left; }
+.alliance-portrait { width: 48%; min-width: 0; align-self: stretch; object-fit: cover; object-position: center top; border: 1px solid var(--border); border-radius: 12px; }
+.alliance-bodyguard-content { flex: 1; min-width: 0; }
+.alliance-bodyguard .alliance-logo { justify-content: flex-start; width: 100%; height: 105px; padding: 0; background: transparent; }
+.alliance-bodyguard h3 { margin-top: 14px; }
 .credit-testimonials .testimonial-track { animation-duration: 100s; }
 .credit-testimonials .testimonial-window:hover .testimonial-track, .credit-testimonials .testimonial-window:focus .testimonial-track, .credit-testimonials.is-paused .testimonial-track { animation-play-state: paused; }
-.credit-testimonial-card { min-height: 270px; }
+.credit-testimonial-card { min-height: 270px; background-size: cover; background-position: center; border: 1px solid color-mix(in oklab, var(--titanium-edge) 70%, transparent); box-shadow: 0 0 18px color-mix(in oklab, var(--highlight) 16%, transparent); }
 .credit-testimonial-card blockquote { font-size: 15px; }
 .legal-dialog { width: min(100%, 680px); max-width: 680px; max-height: min(85vh, 800px); overflow-y: auto; }
 .legal-dialog h3 { margin: 0; }
 .legal-copy strong { color: var(--foreground); }
 .legal-copy a { color: var(--highlight); text-decoration: underline; }
-@media(max-width:760px) { .certification-mega { width: 92px; height: 43px; } .footer-mega-logo { width: 110px; height: 52px; } .alliance-portrait { width: 90px; } }
+@media(max-width:760px) { .hero { background-color: var(--background); background-size: 100% 100%, auto 740px; background-position: center, 75% top; background-repeat: no-repeat; } .certification-mega { width: 92px; height: 43px; } .footer-mega-logo { width: 110px; height: 52px; } }
+@media(max-width:420px) { .alliance-card.alliance-bodyguard { gap: 12px; padding: 16px; } .alliance-portrait { width: 44%; } }
 @media(prefers-reduced-motion:reduce) { .credit-testimonials .testimonial-window { overflow-x: auto; } .credit-testimonials .testimonial-track { animation: none; } }

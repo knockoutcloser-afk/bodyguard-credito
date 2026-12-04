@@ -11,13 +11,22 @@ const testimonials = [
   { name: "Héctor Guzmán", role: "Director Comercial, Distribuidora Pacífico", quote: "Tras una respuesta lenta en banca tradicional, el seguimiento y la orientación de Abraham Solís nos permitieron analizar alternativas de financiamiento acordes a nuestra empresa." },
 ];
 
+const testimonialBackgrounds = [
+  "/images/testimonial-logistics.webp",
+  "/images/testimonial-industrial.webp",
+  "/images/testimonial-commerce.webp",
+  "/images/testimonial-manufacturing.webp",
+  "/images/testimonial-healthcare.webp",
+  "/images/testimonial-distribution.webp",
+];
+
 export function CreditTestimonials() {
   const [paused, setPaused] = useState(false);
 
   return <div className={`credit-testimonials ${paused ? "is-paused" : ""}`} role="region" aria-label="Testimonios de clientes">
     <div className="testimonial-window" tabIndex={0} aria-label="Testimonios; enfoca para pausar el movimiento" onTouchStart={() => setPaused(true)}>
       <div className="testimonial-track">{[0, 1].map(copy => <div className="testimonial-group" key={copy} aria-hidden={copy === 1 || undefined}>
-        {testimonials.map(item => <article className="testimonial-card credit-testimonial-card" key={`${copy}-${item.name}`}>
+        {testimonials.map((item, index) => <article className="testimonial-card credit-testimonial-card" key={`${copy}-${item.name}`} style={{ backgroundImage: `linear-gradient(color-mix(in oklab, var(--background) 88%, transparent), color-mix(in oklab, var(--background) 94%, transparent)), url("${testimonialBackgrounds[index]}")` }}>
           <blockquote>“{item.quote}”</blockquote>
           <div className="testimonial-person"><div><strong>{item.name}</strong><small>{item.role}</small></div></div>
         </article>)}
